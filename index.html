@@ -20,7 +20,7 @@
       </a>
       <button class="menu-toggle" id="menuToggle" aria-label="মেনু খুলুন" aria-expanded="false"><span></span><span></span><span></span></button>
       <nav id="mainNav">
-        <a href="#home" class="active">হোম</a><a href="#about">আমাদের কথা</a><a href="#updates">আপডেট</a><a href="#services">স্থানীয় সেবা</a><a href="#gallery">গ্যালারি</a><a href="#contact" class="nav-cta">যোগাযোগ</a>
+        <a href="#home" class="active">হোম</a><a href="#about">আমাদের কথা</a><a href="#updates">আপডেট</a><a href="#eta">ETA</a><a href="#services">স্থানীয় সেবা</a><a href="#gallery">গ্যালারি</a><a href="#contact" class="nav-cta">যোগাযোগ</a>
       </nav>
     </div>
   </header>
@@ -59,6 +59,16 @@
         <div class="notice-strip"><span class="notice-icon">!</span><div><b>কমিউনিটি নোটিশ</b><p>এখানে যাচাই করা স্থানীয় ঘোষণা ও জরুরি আপডেট প্রকাশ করুন।</p></div><span class="notice-chip">NOTICE</span></div>
         <div class="card-grid" id="newsGrid" aria-live="polite"></div>
         <p class="demo-note">নতুন খবর যোগ করতে content.js ফাইলে news তালিকায় একটি নতুন আইটেম যোগ করুন।</p>
+      </div>
+    </section>
+
+    <section class="eta-section section" id="eta">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="section-tag">LIVE ETA</span><h2>পৌঁছানোর <span>আনুমানিক সময়</span></h2></div>
+          <p class="heading-caption">সর্বশেষ অবস্থান ও আনুমানিক ETA</p>
+        </div>
+        <div class="eta-board" id="etaBoard" aria-live="polite"></div>
       </div>
     </section>
 

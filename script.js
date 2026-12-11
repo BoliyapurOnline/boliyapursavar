@@ -28,6 +28,28 @@ newsGrid.innerHTML = (data.news || []).map((item, index) => `
     <div class="news-content"><span class="category">${safe(item.category)}</span>${item.date ? `<small class="content-date">${safe(item.date)}</small>` : ""}<h3>${safe(item.title)}</h3><p>${safe(item.description)}</p><a href="${safe(validLink(item.link))}" class="text-link">${safe(item.linkText || "আরও জানুন")} <b>→</b></a></div>
   </article>`).join("") || `<p class="empty-state">এখনো কোনো আপডেট যোগ করা হয়নি। content.js ফাইলে খবর যোগ করুন।</p>`;
 
+// লাইভ ETA
+const etaBoard = document.getElementById("etaBoard");
+etaBoard.innerHTML = (data.eta || []).map(item => {
+  const progress = Math.max(0, Math.min(100, Number(item.progress) || 0));
+  return `
+    <article class="eta-card">
+      <div class="eta-card-head">
+        <div><span class="eta-status-dot"></span><b>${safe(item.status || "আপডেট পাওয়া যাচ্ছে")}</b></div>
+        <small>সর্বশেষ আপডেট: ${safe(item.updated || "এইমাত্র")}</small>
+      </div>
+      <div class="eta-main">
+        <div><small>আনুমানিক পৌঁছানোর সময়</small><strong>${safe(item.eta || "জানানো হয়নি")}</strong></div>
+        <div><small>বর্তমান অবস্থান</small><b>${safe(item.location || "অজানা")}</b></div>
+      </div>
+      <div class="eta-progress-label"><span>${safe(item.title || "ETA")}</span><b>${progress}%</b></div>
+      <div class="eta-progress" role="progressbar" aria-label="${safe(item.title || "ETA")}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${progress}">
+        <span style="width:${progress}%"></span>
+      </div>
+      ${item.note ? `<p class="eta-note">${safe(item.note)}</p>` : ""}
+    </article>`;
+}).join("") || `<p class="empty-state">এখনো কোনো ETA তথ্য যোগ করা হয়নি। content.js ফাইলে eta তালিকায় তথ্য যোগ করুন।</p>`;
+
 // স্থানীয় সেবা ডিরেক্টরি
 const serviceGrid = document.getElementById("serviceGrid");
 serviceGrid.innerHTML = (data.services || []).map(item => {
