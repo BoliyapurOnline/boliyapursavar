@@ -6,6 +6,7 @@ A free, responsive static website built with HTML, CSS and JavaScript.
 - `index.html` — page structure and Bangla content
 - `style.css` — responsive modern design
 - `script.js` — mobile menu, current year and contact-form email draft
+- `content.js` — news, ETA, local services and gallery content
 
 ## Before publishing
 1. Open `index.html` and replace demo/sample copy with verified local information.

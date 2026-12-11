@@ -34,3 +34,23 @@
 .empty-state{grid-column:1/-1;padding:20px;background:#f7faf8;border-radius:9px}
 @media(max-width:800px){.gallery-image-link{height:180px}}
 @media(max-width:520px){.news-photo-wrap{height:135px}.gallery-image-link{height:145px}.gallery-tile figcaption{padding:9px}.gallery-tile figcaption b{font-size:12px}}
+
+/* Live ETA */
+.eta-section{background:#fff}
+.eta-board{display:grid;grid-template-columns:1fr;gap:15px}
+.eta-card{border:1px solid #dde9e2;border-radius:12px;padding:22px;background:linear-gradient(135deg,#f8fbf9,#fff)}
+.eta-card-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:17px;border-bottom:1px solid #edf2ef}
+.eta-card-head>div{display:flex;align-items:center;gap:9px;color:#1f5c49;font-size:14px}
+.eta-card-head small{color:#91a098;font-size:11px}
+.eta-status-dot{width:9px;height:9px;border-radius:50%;background:#20a273;box-shadow:0 0 0 5px #20a27318}
+.eta-main{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:22px 0 18px}
+.eta-main small,.eta-main strong,.eta-main b{display:block}
+.eta-main small{color:#87978f;font-size:11px;margin-bottom:5px}
+.eta-main strong{color:#0b5b4b;font-size:34px;line-height:1}
+.eta-main b{color:#34574d;font-size:16px}
+.eta-progress-label{display:flex;justify-content:space-between;color:#6c8077;font-size:12px;margin-bottom:8px}
+.eta-progress-label b{color:#0b8066}
+.eta-progress{height:8px;border-radius:20px;background:#e5eee8;overflow:hidden}
+.eta-progress span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#0b8066,#7ebd75)}
+.eta-note{font-size:12px;color:#7f9189;margin:14px 0 0}
+@media(max-width:520px){.eta-card{padding:17px}.eta-card-head{align-items:flex-start;gap:8px}.eta-card-head small{text-align:right}.eta-main{grid-template-columns:1fr}.eta-main strong{font-size:30px}}
