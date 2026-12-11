@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/configuration/schema.json",
+  "name": "md-tusher-farm-api",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-11",
+  "workers_dev": true,
+  "vars": {
+    "ALLOWED_ORIGIN": "https://boliyapuronline.github.io"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "md-tusher-farm",
+      "database_id": "SET_AFTER_CREATING_A_NEW_D1_DATABASE",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
